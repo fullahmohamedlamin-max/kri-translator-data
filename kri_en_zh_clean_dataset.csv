@@ -1,0 +1,400 @@
+id,kri_sentence,en_sentence,zh_sentence
+1.0,Gud mɔnin! Aw di wok de go?,Good morning! How is work going?,早上好！工作怎么样
+2.0,Wetin na yu nem?,What is your name?,你叫什么名字
+3.0,Dis rili impɔtant fɔ wi biznɛs.,This is very important for our business.,这对我们的生意非常重要
+4.0,Yu angri? Wi kin it.,Are you hungry? We can eat.,你饿了吗？我们可以吃饭
+5.0,A lɛk yu. A sɔri fɔ mi.,I love you. I am sorry.,我爱你 我很抱歉
+6.0,A want fɔ slip naw.,I want to sleep now.,我现在想睡觉
+7.0,Aw yu layf de na dis mɔnt?,How is your life this month?,你这个月生活怎么样
+8.0,Wi nid fɔ go fɔ stɔd tumara.,We need to go to study tomorrow.,我们明天需要去学习
+9.0,Plɛnti ren de kam na Epril.,Plenty of rain is coming in April.,四月会有很多雨
+10.0,Yu kin ɛp mi wit dis bɔku tin?,Can you help me with this large thing?,你能帮我处理这个大东西吗
+11.0,Di uman de sho bɔku prawd.,The woman is showing a lot of pride.,这位女士表现出很多自豪
+12.0,Di wok nid bɔku skil.,The job needs a lot of skill.,这份工作需要很多技能
+13.0,Wetin na yu prɔblɛm? Yu fred?,What is your problem? Are you panicking?,你有什么问题？你在恐慌吗
+14.0,Tɛnki fɔ yu want fɔ ɛp.,Thank you for your desire to help.,谢谢你想要帮助的意愿
+15.0,Wi mɔs tek tɛm fɔ ol di big tin.,We must take time to hold the large thing.,我们必须花时间拿着这个大东西
+16.0,Di buk gɛt ɔl di nyu tin dɛn.,The book has all the new information.,这本书有所有新信息
+17.0,I de snor wikɛd we i slip.,He snores badly when he sleeps.,他睡觉时打鼾得很厉害
+18.0,Wi nid fɔ du dis wok kwik.,We need to do this work fast.,我们需要快速完成这项工作
+19.0,Di pen na mi leg de mek mi fred.,The pain in my leg is making me panic.,我腿上的疼痛让我感到恐慌
+20.0,"We di ples dak, dat na Dɔsk.","When the place is dark, that is Dusk.",当地方变黑时，那就是黄昏
+21.0,Wi de tek pat na dis epoch.,We are taking part in this epoch.,我们正在参与这个时代
+22.0,Di spid we wi de wok na gud.,The pace at which we are working is good.,我们工作速度是好的
+23.0,Mi want fɔ si am wan mɔment nɔmɔ.,I only want to see him for one moment.,我只想见他一小会儿
+24.0,Tumara bambay go bring nyu tin.,The future will bring new things.,未来会带来新事物
+25.0,Sɔntɛm na May wi go mit.,Perhaps in May we will meet.,也许我们会在五月见面
+26.0,Mi layf go de sote go.,My life will be for eternity.,我的生命将是永恒的
+27.0,Di mɔnt de dɔn.,The month is ending.,这个月快结束了
+28.0,A go drayv di kɔmpani motoka.,I will drive the company vehicle.,我将驾驶公司的汽车
+29.0,Disɛmba na wan bɔku tin mɔnt.,December is a very busy month.,十二月是一个非常忙碌的月份
+30.0,A kin ɛp yu wit yu want?,Can I help you with what you desire?,我能帮你实现你的愿望吗
+31.0,A de go wok.,I am going to work.,我去上班
+32.0,Aw di bodi?,How are you?,你好吗
+33.0,Mi de bai nyam.,I am buying food.,我在买食物
+34.0,Di sun de hot.,The sun is hot.,太阳很热
+35.0,Mi wan go China fo biznɛs.,I want to go to China for business.,我想去中国做生意
+36.0,Wi de plan wan meetin.,We are planning a meeting.,我们正在计划一次会议
+37.0,Di flight go Freetown start 10 am.,The flight to Freetown starts at 10 am.,飞往弗里敦的航班在上午10点起飞
+38.0,Mi get di passport.,I got the passport.,我拿到护照了
+39.0,Mi de go hospital fo checkup.,I am going to the hospital for a checkup.,我去医院检查
+40.0,Aw body feel fine.,My body feels fine.,我的身体感觉很好
+41.0,A de cook fo mi family.,I am cooking for my family.,我在为家人做饭
+42.0,Mi de study fo school.,I am studying for school.,我在为学校学习
+43.0,Wi de go market fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+44.0,A body de pain.,My body hurts.,我身体疼
+45.0,Di rain de fall.,It is raining.,正在下雨。
+46.0,A de watch TV.,I am watching TV.,我在看电视
+47.0,Aw di nyam?,How is the food?,食物怎么样
+48.0,Mi wan drink wata.,I want to drink water.,我想喝水
+49.0,Di baby de sleep.,The baby is sleeping.,宝宝在睡觉
+50.0,A de read buk.,I am reading a book.,我在读书
+51.0,Wi de talk bout di project.,We are talking about the project.,我们在讨论这个项目
+52.0,Di bus de late.,The bus is late.,公交车晚点了
+53.0,Mi need go toilet.,I need to go to the toilet.,我需要去厕所
+54.0,A body de hot.,I feel hot.,我觉得很热
+55.0,Aw di news?,What’s the news?,新闻怎么样
+56.0,Mi wan buy cloth.,I want to buy clothes.,我想买衣服
+57.0,Di phone de ring.,The phone is ringing.,电话在响
+58.0,A de write email.,I am writing an email.,我在写邮件
+59.0,Mi de go gym.,I am going to the gym.,我去健身房。
+60.0,Di shop close 6 pm.,The shop closes at 6 pm.,商店6点关门
+61.0,Mi de clean di house.,I am cleaning the house.,我在打扫房子
+62.0,Aw di time?,What time is it?,现在几点
+63.0,Mi de go Freetown.,I am going to Freetown.,我去弗里敦
+64.0,Di market de full.,The market is crowded.,市场很拥挤
+65.0,Mi wan eat rice.,I want to eat rice.,我想吃米饭
+66.0,Di water de cold.,The water is cold.,水很冷。
+67.0,Mi de wash clothes.,I am washing clothes.,我在洗衣服。
+68.0,Di road de long.,The road is long.,路很长。
+69.0,Mi de play football.,I am playing football.,我在踢足球。
+70.0,Aw body feel tired.,I feel tired.,我觉得累
+71.0,Mi de call mi friend.,I am calling my friend.,我在打电话给朋友
+72.0,Di car de fast.,The car is fast.,车很快
+73.0,Mi need rest.,I need rest.,我需要休息
+74.0,Di teacher de explain.,The teacher is explaining.,老师在讲解
+75.0,Mi wan go shop.,I want to go to the shop.,我想去商店
+76.0,Di children de play.,The children are playing.,孩子们在玩
+77.0,Mi de cook rice.,I am cooking rice.,我在做米饭
+78.0,Di sun de shine.,The sun is shining.,太阳在照耀
+79.0,Mi de read newspaper.,I am reading the newspaper.,我在看报纸
+80.0,Aw body fine today.,I am feeling good today.,我今天感觉很好
+81.0,Mi de go chop.,I am going to eat.,我去吃饭
+82.0,Di padi dɛn de wait fo mi.,My friends are waiting for me.,我的朋友们在等我
+83.0,Mi de raed buk na library.,I am reading a book in the library.,我在图书馆读书
+84.0,Wi de go stap na hotel.,We are staying at the hotel.,我们住在酒店
+85.0,Di bus don reach na town.,The bus has arrived in town.,公交车到城里了
+86.0,Mi wan drink tea.,I want to drink tea.,我想喝茶
+87.0,Di chik dɛn de run fast.,The chickens are running fast.,鸡跑得很快
+88.0,A de kɔl mi mama.,I am calling my mother.,我在给妈妈打电话
+89.0,Wi de plan fo weekend trip.,We are planning a weekend trip.,我们在计划周末旅行
+90.0,Di shop de sel fruit.,The shop sells fruits.,商店卖水果
+91.0,Mi de wosh clɔt.,I am washing clothes.,我在洗衣服
+92.0,Di pikin dɛn de play football.,The children are playing football.,孩子们在踢足球
+93.0,A de watch TV.,I am watching TV.,我在看电视
+94.0,Wi de go makit fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+95.0,Mi de sleep afta lunch.,I am sleeping after lunch.,我午饭后睡觉
+96.0,Di sun de hot.,The sun is hot.,太阳很热
+97.0,A de study fo skul.,I am studying for school.,我在为学校学习
+98.0,Wi gɛt meeting na Monday.,We have a meeting on Monday.,我们周一有会议
+99.0,Mi wan buy nyu klos.,I want to buy new clothes.,我想买新衣服
+100.0,Di doctor de trit patient.,The doctor is treating patients.,医生在治疗病人
+101.0,Wi de wok na faktri.,We work in the factory.,我们在工厂工作
+102.0,Di machine nɔ de wok.,The machine is not working.,机器不工作
+103.0,A de send imel now.,I am sending email now.,我现在发邮件
+104.0,Wi gɛt dɛdline tumara.,We have a deadline tomorrow.,我们明天有截止日期
+105.0,Di project de go fayn.,The project is going well.,项目进展顺利
+106.0,Yu kin kom na ofis?,Can you come to the office?,你能来办公室吗
+107.0,A de mek report fɔ boss.,I am making a report for the boss.,我在给老板做报告
+108.0,Wi de diskus di plan.,We are discussing the plan.,我们在讨论计划
+109.0,Di tem de wok togɛda.,The team works together.,团队一起工作
+110.0,A de atɛn meeting.,I am attending a meeting.,我在参加会议
+111.0,Wi gɛt problem wit transport.,We have a problem with transport.,我们运输有问题
+112.0,Di price don go ɔp.,The price has gone up.,价格上涨了
+113.0,A de negoshiet kontrak.,I am negotiating a contract.,我在谈判合同
+114.0,Wi de ekspɔt go China.,We export to China.,我们出口到中国
+115.0,Di quality na impɔtant.,Quality is important.,质量很重要
+116.0,Yu kin sho mi di sample?,Can you show me the sample?,你能给我看样品吗
+117.0,A de ordɛr material.,I am ordering materials.,我在订购材料
+118.0,Wi de train nyu employe.,We are training new employees.,我们在培训新员工
+119.0,Mi de go hospital fo checkup.,I am going to the hospital for a checkup.,我去医院检查
+120.0,Aw body feel fine.,I feel fine.,我觉得很好
+121.0,Mi wan go China fo biznɛs.,I want to go to China for business.,我想去中国做生意
+122.0,Di flight start na 10 am.,The flight starts at 10 am.,航班在上午10点起飞
+123.0,Mi de read newspaper.,I am reading the newspaper.,我在看报纸
+124.0,Wi de go market fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+125.0,Di water de cold.,The water is cold.,水很冷
+126.0,Mi de play football.,I am playing football.,我在踢足球
+127.0,Di road de long.,The road is long.,路很长
+128.0,Mi need rest.,I need rest.,我需要休息
+129.0,Di children de play.,The children are playing.,孩子们在玩
+130.0,Mi de call mi friend.,I am calling my friend.,我在打电话给朋友
+131.0,Gud mɔnin! Aw yu slip?,Good morning! How did you sleep?,早上好！你睡得怎么样
+132.0,A de go wok na ofis.,I am going to the office.,我去办公室上班
+133.0,Wi gɛt biznɛs mitin tumara.,We have a business meeting tomorrow.,我们明天有商务会议
+134.0,Di makit de na Janwari.,The market is in January.,市场在一月份
+135.0,Yu wan bay nyu klos?,Do you want to buy new clothes?,你想买新衣服吗
+136.0,A de it afta smɔl tɛm.,I will eat after a while.,我一会儿吃
+137.0,Di ren de kam na July.,The rain comes in July.,雨在七月份来
+138.0,Wi kompani de du biznɛs wit China.,Our company does business with China.,我们公司和中国做生意
+139.0,A gɛt angri fɔ it.,I am hungry to eat.,我饿了要吃东西
+140.0,Di wokman de wok kwik.,The worker is working fast.,工人工作得很快
+141.0,Mi padi de kam na os.,My friend is coming home.,我的朋友来家里
+142.0,Wi de lan Krio langwej.,We are learning Krio language.,我们在学克里奥语
+143.0,Di ticha de tich gud.,The teacher teaches well.,老师教得很好
+144.0,A wan bay nyu motoka.,I want to buy a new car.,我想买新车
+145.0,Di biznɛs de gro kwik.,The business is growing fast.,生意增长很快
+146.0,Yu kin ɛp mi wit dis wok?,Can you help me with this work?,你能帮我做这个工作吗
+147.0,Wi de go na makit now.,We are going to the market now.,我们现在去市场
+148.0,Di moni nɔ du fɔ bay os.,The money is not enough to buy a house.,钱不够买房
+149.0,A de wok na bank.,I work at the bank.,我在银行工作
+150.0,Pikin dɛn de ple na skul.,Children are playing at school.,孩子们在学校玩
+151.0,Wi gɛt big mitin na Monday.,We have a big meeting on Monday.,我们周一有个大会议
+152.0,Di kɔntrak don dɔn.,The contract is finished.,合同完成了
+153.0,A de luk fɔ nyu wok.,I am looking for new work.,我在找新工作
+154.0,Di kɔmpiuta de wok fayn.,The computer works well.,电脑运行良好
+155.0,Wi de mek profit dis ia.,We are making profit this year.,我们今年盈利
+156.0,Yu gɛt kweshtɔn fɔ aks?,Do you have questions to ask?,你有问题要问吗
+157.0,Di customer de kam tide.,The customer is coming today.,客户今天来
+158.0,A de prepar fɔ prezenteshɔn.,I am preparing for a presentation.,我在准备演示
+159.0,Wi wan invɛst na China.,We want to invest in China.,我们想在中国投资
+160.0,Di produk de sel gud.,The product sells well.,产品卖得很好
+161.0,A de go na ospitul.,I am going to the hospital.,我去医院
+162.0,Di doktor de trit patient.,The doctor is treating patients.,医生在治疗病人
+163.0,Wi de wok na faktri.,We work in the factory.,我们在工厂工作
+164.0,Di machine nɔ de wok.,The machine is not working.,机器不工作
+165.0,A de send imel now.,I am sending email now.,我现在发邮件
+166.0,Wi gɛt dɛdline tumara.,We have a deadline tomorrow.,我们明天有截止日期
+167.0,Di project de go fayn.,The project is going well.,项目进展顺利
+168.0,Yu kin kom na ofis?,Can you come to the office?,你能来办公室吗
+169.0,A de mek report fɔ boss.,I am making a report for the boss.,我在给老板做报告
+170.0,Wi de diskus di plan.,We are discussing the plan.,我们在讨论计划
+171.0,Di tem de wok togɛda.,The team works together.,团队一起工作
+172.0,A de atɛn meeting.,I am attending a meeting.,我在参加会议
+173.0,Wi gɛt problem wit transport.,We have a problem with transport.,我们运输有问题
+174.0,Di price don go ɔp.,The price has gone up.,价格上涨了
+175.0,A de negoshiet kontrak.,I am negotiating a contract.,我在谈判合同
+176.0,Wi de ekspɔt go China.,We export to China.,我们出口到中国
+177.0,Di quality na impɔtant.,Quality is important.,质量很重要
+178.0,Yu kin sho mi di sample?,Can you show me the sample?,你能给我看样品吗
+179.0,A de ordɛr material.,I am ordering materials.,我在订购材料
+180.0,Wi de train nyu employe.,We are training new employees.,我们在培训新员工
+181.0,A de go wok.,I am going to work.,我去上班
+182.0,Aw di bodi?,How are you?,你好吗
+183.0,Mi de bai nyam.,I am buying food.,我在买食物
+184.0,Di sun de hot.,The sun is hot.,太阳很热
+185.0,Mi wan go China fo biznɛs.,I want to go to China for business.,我想去中国做生意。
+186.0,Wi de plan wan meetin.,We are planning a meeting.,我们正在计划一次会议
+187.0,Di flight go Freetown start 10 am.,The flight to Freetown starts at 10 am.,飞往弗里敦的航班在上午10点起飞
+188.0,Mi get di passport.,I got the passport.,我拿到护照了
+189.0,Mi de go hospital fo checkup.,I am going to the hospital for a checkup.,我去医院检查
+190.0,Aw body feel fine.,My body feels fine.,我的身体感觉很好
+191.0,A de cook fo mi family.,I am cooking for my family.,我在为家人做饭
+192.0,Mi de study fo school.,I am studying for school.,我在为学校学习
+193.0,Wi de go market fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+194.0,A body de pain.,My body hurts.,我身体疼
+195.0,Di rain de fall.,It is raining.,正在下雨
+196.0,A de watch TV.,I am watching TV.,我在看电视
+197.0,Aw di nyam?,How is the food?,食物怎么样
+198.0,Mi wan drink wata.,I want to drink water.,我想喝水。
+199.0,Di baby de sleep.,The baby is sleeping.,宝宝在睡觉
+200.0,A de read buk.,I am reading a book.,我在读书
+201.0,Wi de talk bout di project.,We are talking about the project.,我们在讨论这个项目
+202.0,Di bus de late.,The bus is late.,公交车晚点了
+203.0,Mi need go toilet.,I need to go to the toilet.,我需要去厕所
+204.0,A body de hot.,I feel hot.,我觉得很热
+205.0,Aw di news?,What’s the news?,新闻怎么样
+206.0,Mi wan buy cloth.,I want to buy clothes.,我想买衣服
+207.0,Di phone de ring.,The phone is ringing.,电话在响
+208.0,A de write email.,I am writing an email.,我在写邮件
+209.0,Mi de go gym.,I am going to the gym.,我去健身房
+300.0,Di shop close 6 pm.,The shop closes at 6 pm.,商店6点关门
+301.0,Mi de clean di house.,I am cleaning the house.,我在打扫房子
+302.0,Aw di time?,What time is it?,现在几点
+303.0,Mi de go Freetown.,I am going to Freetown.,我去弗里敦
+304.0,Di market de full.,The market is crowded.,市场很拥挤
+305.0,Mi wan eat rice.,I want to eat rice.,我想吃米饭
+306.0,Di water de cold.,The water is cold.,水很冷
+307.0,Mi de wash clothes.,I am washing clothes.,我在洗衣服
+308.0,Di road de long.,The road is long.,路很长
+309.0,Mi de play football.,I am playing football.,我在踢足球
+310.0,Aw body feel tired.,I feel tired.,我觉得累
+311.0,Mi de call mi friend.,I am calling my friend.,我在打电话给朋友
+312.0,Di car de fast.,The car is fast.,车很快
+313.0,Mi need rest.,I need rest.,我需要休息
+314.0,Di teacher de explain.,The teacher is explaining.,老师在讲解
+315.0,Mi wan go shop.,I want to go to the shop.,我想去商店
+316.0,Di children de play.,The children are playing.,孩子们在玩
+317.0,Mi de cook rice.,I am cooking rice.,我在做米饭
+318.0,Di sun de shine.,The sun is shining.,太阳在照耀
+319.0,Mi de read newspaper.,I am reading the newspaper.,我在看报纸
+320.0,Aw body fine today.,I am feeling good today.,我今天感觉很好
+321.0,Mi de go chop.,I am going to eat.,我去吃饭
+322.0,Di padi dɛn de wait fo mi.,My friends are waiting for me.,我的朋友们在等我
+323.0,Mi de raed buk na library.,I am reading a book in the library.,我在图书馆读书
+324.0,Wi de go stap na hotel.,We are staying at the hotel.,我们住在酒店
+325.0,Di bus don reach na town.,The bus has arrived in town.,公交车到城里了
+326.0,Mi wan drink tea.,I want to drink tea.,我想喝茶。
+327.0,Di chik dɛn de run fast.,The chickens are running fast.,鸡跑得很快
+328.0,A de kɔl mi mama.,I am calling my mother.,我在给妈妈打电话
+329.0,Wi de plan fo weekend trip.,We are planning a weekend trip.,我们在计划周末旅行
+330.0,Di shop de sel fruit.,The shop sells fruits.,商店卖水果
+331.0,Mi de wosh clɔt.,I am washing clothes.,我在洗衣服。
+332.0,Di pikin dɛn de play football.,The children are playing football.,孩子们在踢足球
+333.0,A de watch TV.,I am watching TV.,我在看电视
+334.0,Wi de go makit fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+335.0,Mi de sleep afta lunch.,I am sleeping after lunch.,我午饭后睡觉
+336.0,Di sun de hot.,The sun is hot.,太阳很热。
+337.0,A de study fo skul.,I am studying for school.,我在为学校学习
+338.0,Wi gɛt meeting na Monday.,We have a meeting on Monday.,我们周一有会议
+340.0,Mi wan buy nyu klos.,I want to buy new clothes.,我想买新衣服
+341.0,Di doctor de trit patient.,The doctor is treating patients.,医生在治疗病人
+342.0,Wi de wok na faktri.,We work in the factory.,我们在工厂工作
+343.0,Di machine nɔ de wok.,The machine is not working.,机器不工作
+345.0,A de send imel now.,I am sending email now.,我现在发邮件
+346.0,Wi gɛt dɛdline tumara.,We have a deadline tomorrow.,我们明天有截止日期
+347.0,Di project de go fayn.,The project is going well.,项目进展顺利
+348.0,Yu kin kom na ofis?,Can you come to the office?,你能来办公室吗
+349.0,A de mek report fɔ boss.,I am making a report for the boss.,我在给老板做报告
+350.0,Wi de diskus di plan.,We are discussing the plan.,我们在讨论计划
+351.0,Di tem de wok togɛda.,The team works together.,团队一起工作
+352.0,A de atɛn meeting.,I am attending a meeting.,我在参加会议
+353.0,Wi gɛt problem wit transport.,We have a problem with transport.,我们运输有问题
+354.0,Di price don go ɔp.,The price has gone up.,价格上涨了
+356.0,A de negoshiet kontrak.,I am negotiating a contract.,我在谈判合同
+357.0,Wi de ekspɔt go China.,We export to China.,我们出口到中国
+358.0,Di quality na impɔtant.,Quality is important.,质量很重要
+359.0,Yu kin sho mi di sample?,Can you show me the sample?,你能给我看样品吗
+360.0,A de ordɛr material.,I am ordering materials.,我在订购材料
+361.0,Wi de train nyu employe.,We are training new employees.,我们在培训新员工
+362.0,Mi de go hospital fo checkup.,I am going to the hospital for a checkup.,我去医院检查
+363.0,Aw body feel fine.,I feel fine.,我觉得很好
+364.0,Mi wan go China fo biznɛs.,I want to go to China for business.,我想去中国做生意
+365.0,Di flight start na 10 am.,The flight starts at 10 am.,航班在上午10点起飞
+366.0,Mi de read newspaper.,I am reading the newspaper.,我在看报纸
+367.0,Wi de go market fo buy nyam.,We are going to the market to buy food.,我们去市场买食物
+368.0,Di water de cold.,The water is cold.,水很冷
+369.0,Mi de play football.,I am playing football.,我在踢足球
+370.0,Di road de long.,The road is long.,路很长
+371.0,Mi need rest.,I need rest.,我需要休息。
+372.0,Di children de play.,The children are playing.,孩子们在玩
+373.0,Mi de call mi friend.,I am calling my friend.,我在打电话给朋友
+374.0,Gud mɔnin! Aw yu slip?,Good morning! How did you sleep?,早上好！你睡得怎么样
+375.0,A de go wok na ofis.,I am going to the office.,我去办公室上班
+376.0,Wi gɛt biznɛs mitin tumara.,We have a business meeting tomorrow.,我们明天有商务会议
+377.0,Di makit de na Janwari.,The market is in January.,市场在一月份
+378.0,Yu wan bay nyu klos?,Do you want to buy new clothes?,你想买新衣服吗
+379.0,A de it afta smɔl tɛm.,I will eat after a while.,我一会儿吃。
+340.0,Di ren de kam na July.,The rain comes in July.,雨在七月份来。
+341.0,Wi kompani de du biznɛs wit China.,Our company does business with China.,我们公司和中国做生意
+342.0,A gɛt angri fɔ it.,I am hungry to eat.,我饿了要吃东西
+343.0,Di wokman de wok kwik.,The worker is working fast.,工人工作得很快
+344.0,Mi padi de kam na os.,My friend is coming home.,我的朋友来家里
+345.0,Wi de lan Krio langwej.,We are learning Krio language.,我们在学克里奥语
+346.0,Di ticha de tich gud.,The teacher teaches well.,老师教得很好
+347.0,A wan bay nyu motoka.,I want to buy a new car.,我想买新车
+348.0,Di biznɛs de gro kwik.,The business is growing fast.,生意增长很快
+349.0,Yu kin ɛp mi wit dis wok?,Can you help me with this work?,你能帮我做这个工作吗
+360.0,Wi de go na makit now.,We are going to the market now.,我们现在去市场
+361.0,Di moni nɔ du fɔ bay os.,The money is not enough to buy a house.,钱不够买房
+362.0,A de wok na bank.,I work at the bank.,我在银行工作
+363.0,Pikin dɛn de ple na skul.,Children are playing at school.,孩子们在学校玩
+364.0,Wi gɛt big mitin na Monday.,We have a big meeting on Monday.,我们周一有个大会议
+365.0,Di kɔntrak don dɔn.,The contract is finished.,合同完成了
+366.0,A de luk fɔ nyu wok.,I am looking for new work.,我在找新工作
+367.0,Di kɔmpiuta de wok faynn.,The computer works well.,电脑运行良好
+368.0,Wi de mek profit dis ia.,We are making profit this year.,我们今年盈利
+369.0,Yu gɛt kweshtɔn fɔ aks?,Do you have questions to ask?,你有问题要问吗
+370.0,Di customer de kam tide.,The customer is coming today.,客户今天来
+371.0,A de prepar fɔ prezenteshɔn.,I am preparing for a presentation.,我在准备演示
+372.0,Wi wan invɛst na China.,We want to invest in China.,我们想在中国投资
+373.0,Di produk de sel gud.,The product sells well.,产品卖得很好。
+374.0,A de go na ospitul.,I am going to the hospital.,我去医院。
+375.0,Di doktor de trit patient.,The doctor is treating patients.,医生在治疗病人
+376.0,Wi de wok na faktri.,We work in the factory.,我们在工厂工作
+377.0,Di machine nɔ de wok.,The machine is not working.,机器不工作
+378.0,A de send imel now.,I am sending email now.,我现在发邮件
+379.0,Wi gɛt dɛdline tumara.,We have a deadline tomorrow.,我们明天有截止日期
+380.0,Di project de go fayn.,The project is going well.,项目进展顺利
+381.0,Yu kin kom na ofis?,Can you come to the office?,你能来办公室吗
+382.0,A de mek report fɔ boss.,I am making a report for the boss.,我在给老板做报告
+383.0,Wi de diskus di plan.,We are discussing the plan.,我们在讨论计划
+384.0,Di tem de wok togɛda.,The team works together.,团队一起工作
+385.0,A de atɛn meeting.,I am attending a meeting.,我在参加会议
+386.0,Wi gɛt problem wit transport.,We have a problem with transport.,我们运输有问题
+387.0,Di price don go ɔp.,The price has gone up.,价格上涨了
+388.0,A de negoshiet kontrak.,I am negotiating a contract.,我在谈判合同
+389.0,Wi de ekspɔt go China.,We export to China.,我们出口到中国
+400.0,Di quality na impɔtant.,Quality is important.,质量很重要
+401.0,Yu kin sho mi di sample?,Can you show me the sample?,你能给我看样品吗
+402.0,A de ordɛr material.,I am ordering materials.,我在订购材料
+403.0,Wi de train nyu employe.,We are training new employees.,我们在培训新员工
+453.0,Yu kin kɔl mi na ofis tɛm.,You can call me during office time.,你可以在办公时间给我打电话
+452.0,Wetin na di prɔblɛm wit di report?,What is the problem with the report?,这份报告有什么问题
+431.0,Di wok nid bɔku skil fɔ du am.,The job needs a lot of skill to do it.,这份工作需要很多技能来完成
+432.0,Wi de it ɔl di nyam na di ples.,We are eating all the food in the place.,我们正在吃掉那里所有的食物
+433.0,Yu kin kom mit mi na May?,Can you come meet me in May?,你五月能来见我吗
+434.0,Di kompani gɛt nyu ofis.,The company has a new office.,这公司有一个新办公室
+435.0,Di price fɔ go ɔp na Jun.,The price will go up in June.,价格会在六月上涨
+436.0,"A lɛk yu, yu na gud padi.","I love you, you are a good friend.",我爱你，你是个好朋友
+437.0,Di bus de go wit gud spes.,The bus is going at a good pace.,公交车以很好的速度前进
+438.0,Wi gɛt plɛnti wok fɔ du na July.,We have plenty of work to do in July.,我们七月有很多工作要做
+439.0,Yu kin ɛp mi fɔ tek dis big tin?,Can you help me take this large thing?,你能帮我拿这个大东西吗
+440.0,Di padi de fred bikɔs i nɔ gɛt wok.,The friend is panicking because he has no job.,朋友因为没工作而恐慌
+441.0,A want fɔ tek dis tɛm fɔ rest.,I want to take this moment to rest.,我想利用这个时刻休息
+442.0,Di wok de go fas fas.,The work is going very fast.,工作进展得很快
+443.0,A de it ɔl wetin yu gi mi.,I am eating all that you gave me.,我正在吃你给我的所有东西
+444.0,Di mɔnt we de kam na Ɔktoba.,The month that is coming is October.,下个月是十月
+445.0,Di kɔmpani gɛt nyu invɛstmɛnt.,The company has a new investment.,这公司有了新投资
+446.0,"A nɔ lɛk yu, yu mek mi vɛks.","I hate you, you made me angry.",我讨厌你，你惹我生气了
+447.0,Di wok we de apin rili impɔtant.,The work that is happening is really important.,正在进行的这项工作非常重要
+448.0,Di kɔntrak nid fɔ go kwik.,The contract needs to go fast.,合同需要快速进行
+449.0,Yu kin tɛl mi wetin na yu nem?,Can you tell me what your name is?,你能告诉我你的名字吗
+450.0,A de go fɔ bay nyu buk na Novɛmba.,I am going to buy new books in November.,我打算在十一月买新书
+451.0,Yu kin ɛp mi fɔ gɛt dis big prɔfit?,Can you help me get this large profit?,你能帮我获得这笔巨大的利润吗
+453.0,Yu kin kɔl mi na ofis tɛm.,You can call me during office time.,你可以在办公时间给我打电话
+,Wetin yu de du na Disɛmba?,What are you doing in December?,你十二月要做什么
+,Yu kin tɔk bɔt di ofis plan?,Can you talk about the office plan?,你能谈谈办公室的计划吗
+,A de wan wan fɔ lan nyu skil.,I slowly want to learn new skills.,我慢慢地想学新技能
+,Di pɔsin nɔ gɛt sɛns bɔt di tin.,The person has no sense about the thing.,那个人对这件事没有常识
+,Wi de gɛt ren fɔ bɔku tɛm na ɔgɔst.,We have rain for a long time in August.,我们八月有很长时间的雨
+,Di big mɔni de mek wi prawd.,The large amount of money makes us proud.,这笔巨额资金使我们骄傲
+,"A angri, mi want it.","I am hungry, I want to eat.",我饿了，我想吃东西
+,Di uman de wok na faktri.,The woman works in the factory.,这位女士在工厂工作
+,A sɔri fɔ wetin a bin du.,I am sorry for what I did.,我为我所做的事感到抱歉
+,Di padi dɛn de snor fayn fayn wan.,The friends are snoring deeply.,朋友们打鼾很深
+,"Gud mɔnin, aw yu layf de?","Good morning, how is your life?",早上好，你生活得怎么样
+,Wetin na yu prɔblɛm wit di masin?,What is your problem with the machine?,你的机器有什么问题
+,Dis ofis rili nyu wan.,This office is a really new one.,这个办公室是真的新的
+,Yu angri? Wi kin bay ɔl di nyam.,Are you hungry? We can buy all the food.,你饿了吗？我们可以买下所有食物
+,Wi gɛt plɛnti tɛm bifo di epoch dɔn.,We have plenty of time before the epoch ends.,在这个时代结束前我们有充足的时间
+,A want fɔ tray fɔ slip nɔmɔ.,I only want to try to sleep.,我只想尝试睡觉
+,"Wetin a wan du, na mi want.","What I want to do, is my desire.",我想做的事，是我的愿望
+,A de go fɔ stɔd bɔt di biznɛs.,I am going to study about the business.,我要去学习有关这生意的事
+,Di big chɛk de giv mi pen.,The large check is giving me pain.,大额支票让我很头疼
+,"Tɛnki fɔ yu, yu ɛp mi bɔku.","Thank you, you helped me a lot.",谢谢你，你帮了我很多
+,Di wokman de go wok pas Fɛbwari.,The worker will go to work after February.,工人二月后会去工作
+,Wetin na yu nem fɔ dis Mach?,What is your name for this March?,你三月的名字是什么
+,"Di biznɛs de gro kwik, so so pawa.","The business is growing fast, such power.",这生意发展很快，如此强大
+,Di tɛm we de kam na tumara bambay.,The time that is coming is the future.,即将到来的时间是未来
+,Mi want fɔ si am wan mɔment nɔmɔ.,I only want to see him for one moment.,我只想见他一小会儿
+,Di price fɔ di tin rili big.,The price for the thing is really large.,这东西的价格确实很高
+,Mi wan bay klos na Epril.,I want to buy clothes in April.,我想在四月买衣服
+,Ow di bodi?,How are you?,你好吗
+,A de go skool,I am going to school,我去学校
+,e get boku food,We have plenty of food,我们有很多食物
+,Di sun de hot,The sun is hot,太阳很热
+,A like di music,I like the music,我喜欢这音乐
+,Yu sabi cook,Do you know how to cook,你会做饭吗
+,Dem pikin de run,The children are running,孩子们在跑
+,A neva see dat,I have never seen that,我从没见过那个
+,Wetin de happen,What is happening,发生了什么
+,Di wata de cold,The water is cold,水很冷
+,A wan buy fish,I want to buy fish,我想买鱼
+,Yu go market,Are you going to the market,你去市场吗
+,Wi go sleep now,We will go to sleep now,我们现在去睡觉
+,Di buk de new,The book is new,这本书是新的
+,A no understand,I don’t understand,: 我不明白
+,Wetin yu want,What do you want,你想要什么
+,A go work tomorrow,I will go to work tomorrow,我明天去工作
+,Di dog de sleep,The dog is sleeping,狗在睡觉
